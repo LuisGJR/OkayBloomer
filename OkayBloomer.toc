@@ -1,0 +1,8 @@
+## Interface: 120000
+## Title: OkayBloomer
+## Notes: Lifebloom duration tracker for Restoration Druids
+## Version: 1.0.0
+## SavedVariables: OkayBloomerDB
+## IconTexture: Interface/AddOns/OkayBloomer/OkayBloomerIcon
+
+OkayBloomer.lua
